@@ -28,3 +28,4 @@ source venv/bin/activate
 pip install -r requirements.txt
 python classify.py
 ```
+The biggest confusion was posts from the medical and space groups being predicted as cars (about 40 each), so the cars class acts as a catch-all for casual posts about buying or using things. Cars were the easiest topic and space was the hardest. This is a guess I haven't tested; checking it would mean reading more of the misclassified posts.
